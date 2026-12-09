@@ -1,64 +1,39 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ankita+%F0%9F%91%8B" alt="Hi, I'm Ankita" /></div>---
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ankita+%F0%9F%91%8B" alt="Hi, I'm Ankita"/><br/>Engineering Student | Aspiring Data Scientist | Developer
 
-👩‍💻 About Me
+</div>---
 
-I'm an engineering student with a strong interest in programming, problem-solving, and data-driven technologies. I enjoy exploring how technology works and using my knowledge to develop practical solutions.
+<h2>👩‍💻 About Me</h2>I'm an engineering student passionate about programming, problem-solving, and data-driven technologies. I enjoy exploring new concepts, understanding the logic behind solutions, and applying my knowledge to build practical projects.
 
-Currently, I'm focused on strengthening my programming fundamentals and building a strong foundation in Data Science.
+Currently, I'm focused on strengthening my technical foundation and developing the skills required to pursue a career in Data Science.
 
-- 💻 Practising Data Structures and Algorithms to improve my logical thinking and problem-solving abilities.
+- 💻 Strengthening my Data Structures and Algorithms skills through consistent problem-solving.
 - 📊 Learning Statistics, Probability, and Data Science concepts.
-- 🐍 Working with Python, C, and C++ to strengthen my programming skills.
+- 🐍 Working with Python, C, and C++ to improve my programming skills.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌐 Learning web technologies and developing my understanding of software development.
-- 📚 Continuously learning new concepts and improving my technical skills.
-- 🎯 Aspiring to become a Data Scientist and work on meaningful, data-driven projects.
+- 🌐 Learning web technologies and understanding software development.
+- 📚 Continuously exploring new technologies and expanding my knowledge.
+- 🎯 Aspiring to become a Data Scientist and build meaningful, data-driven solutions.
 
 ---
 
-🛠️ Languages & Tools
-
-Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python&perline=3&size=65" alt="Programming Languages"/>
-</p><p align="center">
-  C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  C++&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  Python
-</p>Web Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css&perline=2&size=65" alt="Web Technologies"/>
-</p><p align="center">
-  HTML5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  CSS3
-</p>Development Tools & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,jupyter,git,github,mysql&perline=5&size=65" alt="Development Tools"/>
-</p><p align="center">
-  VS Code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  Jupyter Notebook&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  Git&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  GitHub&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  MySQL
+<h2>🛠️ Languages & Tools</h2><h3>Programming Languages</h3><p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python&perline=3&size=75" alt="C, C++, Python"/>
+</p><br/><h3>Web Technologies</h3><p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&perline=2&size=75" alt="HTML, CSS"/>
+</p><br/><h3>Development Tools & Technologies</h3><p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql&perline=4&size=75" alt="VS Code, Git, GitHub, MySQL"/>
 </p>---
 
-📊 GitHub Statistics
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankitamilk2007-eng&show_icons=true&theme=tokyonight&hide_border=true&hide=issues" alt="GitHub Statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitamilk2007-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/><br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitamilk2007-eng&theme=tokyo-night&hide_border=true" alt="GitHub Contributions"/></div>---
-
-🔗 Connect With Me
-
-<div align="center"><a href="https://www.linkedin.com/in/ankita-amilkanthwar-623b84383/">
+<h2>🔗 Connect With Me</h2><div align="center"><a href="https://www.linkedin.com/in/ankita-amilkanthwar-623b84383/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
+</a>  
+
 <a href="https://github.com/ankitamilk2007-eng">
-  <img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>  
+
+<a href="https://leetcode.com/u/Ankita_3_2007/">
+  <img src="https://img.shields.io/badge/LeetCode-Follow%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a></div>---
 
 <div align="center">✨ Learn Consistently. Build Patiently. Improve Every Day. 🚀
