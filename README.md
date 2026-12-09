@@ -33,7 +33,7 @@ Currently, I'm focused on strengthening my technical foundation and developing t
 <a href="https://leetcode.com/u/Ankita_3_2007/">
   <img src="https://img.shields.io/badge/LeetCode-Follow%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a></div>
-
+<br/>
 <div align="center">✨ Learn Consistently. Build Patiently. Improve Every Day. 🚀
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:8957E5&height=120&section=footer" alt="Footer"/></div>
